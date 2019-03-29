@@ -21,7 +21,6 @@ Last element of `CommandVec` must point `null`.
 ```c
 typedef Command ** CommandVec;
 ```
-<br>
 # Functions
 ## read_line()
 reads a single line from `infile`. The function can read long line.
